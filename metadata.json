@@ -1,0 +1,6 @@
+{
+  "name": "Zizz",
+  "description": "Full-featured real-time chat application powered by Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

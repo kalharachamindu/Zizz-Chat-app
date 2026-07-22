@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045255510504",
+    "project_id": "my-chat-app-2a8b1",
+    "storage_bucket": "my-chat-app-2a8b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045255510504:android:535937c45762f21aea2c5d",
+        "android_client_info": {
+          "package_name": "com.aistudio.zizz.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiCd2tAiKozHZt3QpMC0LsKp6LLtLJxD4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
